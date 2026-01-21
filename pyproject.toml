@@ -1,0 +1,7 @@
+[project]
+name = "sales-agent-integration"
+version = "0.1.0"
+description = "An intelligent AI-powered sales agent system designed to integrate seamlessly with Shopify, WooCommerce, etc leveraging Elasticsearch for high-performance data retrieval and storage."
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = []
