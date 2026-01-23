@@ -64,4 +64,5 @@ dmypy.json
 scripts/
 
 # Documentation
-DOCKER_CHEATSHEET.md
+*.md
+!README.md
